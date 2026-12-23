@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="850" viewBox="0 0 1900 850" role="img" aria-labelledby="title desc">
+<title id="title">Variant 2 — Contrastive-Learning-Enhanced Multimodal Fusion</title><desc id="desc">Each modality is compressed to a vector before bidirectional fusion; a contrastive projection head supplements regression during training.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#52637A"/></marker>
+  <marker id="arrowBlue" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#3977B8"/></marker>
+  <marker id="arrowTeal" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#238A7A"/></marker>
+  <marker id="arrowViolet" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#7657AE"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#F7F9FC"/>
+<text x="52" y="58" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700" fill="#172B4D">Variant 2 — Contrastive-Learning-Enhanced Multimodal Fusion</text>
+<text x="52" y="91" font-family="Inter,Arial,sans-serif" font-size="16" fill="#52637A">Each modality is compressed to a vector before bidirectional fusion; a contrastive projection head supplements regression during training.</text>
+
+<rect x="38" y="150" width="635" height="200" rx="22" fill="#F0F6FD" stroke="#D4E3F3"/>
+<rect x="38" y="425" width="635" height="200" rx="22" fill="#EFF8F6" stroke="#D0EAE4"/>
+<text x="58" y="178" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" fill="#3977B8">NUMERICAL STREAM</text>
+<text x="58" y="453" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" fill="#238A7A">NEWS STREAM</text>
+<rect x="65" y="210" width="220" height="120" rx="18" fill="#FFFFFF" stroke="#3977B8" stroke-width="2"/>
+<text x="175.0" y="240" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#172B4D">OHLCV history</text>
+<text x="175.0" y="266" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">Sequence of 5 daily features</text>
+<text x="175.0" y="285" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">Open · High · Low · Close · Volume</text>
+<rect x="350" y="210" width="285" height="120" rx="18" fill="#DCEBFA" stroke="#3977B8" stroke-width="2"/>
+<text x="492.5" y="240" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#172B4D">LSTM numerical encoder</text>
+<text x="492.5" y="266" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">1-layer unidirectional LSTM</text>
+<text x="492.5" y="285" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">Last hidden state · LayerNorm</text>
+<text x="492.5" y="304" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">Dropout · projection 128 → 256</text>
+<path d="M285,270 L350,270" fill="none" stroke="#3977B8" stroke-width="3" marker-end="url(#arrowBlue)"/>
+<rect x="65" y="485" width="220" height="120" rx="18" fill="#FFFFFF" stroke="#238A7A" stroke-width="2"/>
+<text x="175.0" y="515" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#172B4D">Daily news headlines</text>
+<text x="175.0" y="541" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">Up to 25 titles per date</text>
+<text x="175.0" y="560" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">Tokenized headline inputs</text>
+<rect x="350" y="485" width="285" height="120" rx="18" fill="#DDF3EF" stroke="#238A7A" stroke-width="2"/>
+<text x="492.5" y="515" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#172B4D">BERT headline encoder</text>
+<text x="492.5" y="541" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">bert-base-uncased embeddings</text>
+<text x="492.5" y="560" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">Attention-based masked aggregation</text>
+<text x="492.5" y="579" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">Projection to 256 dimensions</text>
+<path d="M285,545 L350,545" fill="none" stroke="#238A7A" stroke-width="3" marker-end="url(#arrowTeal)"/>
+<rect x="730" y="275" width="300" height="235" rx="18" fill="#ECE6FA" stroke="#7657AE" stroke-width="2"/>
+<text x="880.0" y="305" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#172B4D">Vector-level cross-attention</text>
+<text x="880.0" y="331" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#52637A">News → OHLCV and OHLCV → News</text>
+<text x="880.0" y="351" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#52637A">Bidirectional multi-head attention</text>
+<text x="880.0" y="371" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#52637A">Residual connections + LayerNorm</text>
+<text x="880.0" y="391" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#52637A">Concatenation and fusion MLP</text>
+<text x="880.0" y="411" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#52637A">Output: one 256-D fused vector</text>
+<path d="M635,270 L730,345" fill="none" stroke="#3977B8" stroke-width="3" marker-end="url(#arrowBlue)"/>
+<path d="M635,545 L730,440" fill="none" stroke="#238A7A" stroke-width="3" marker-end="url(#arrowTeal)"/>
+<rect x="1085" y="335" width="195" height="115" rx="18" fill="#FFFFFF" stroke="#7657AE" stroke-width="2"/>
+<text x="1182.5" y="365" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#172B4D">Fused feature</text>
+<text x="1182.5" y="391" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#52637A">256-D representation</text>
+<path d="M1030,392 L1085,392" fill="none" stroke="#7657AE" stroke-width="3" marker-end="url(#arrowViolet)"/>
+<rect x="1340" y="190" width="245" height="145" rx="18" fill="#FFF0D6" stroke="#C58722" stroke-width="2"/>
+<text x="1462.5" y="220" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#172B4D">Prediction head</text>
+<text x="1462.5" y="246" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#52637A">MLP: 256 → 128 → 64 → 1</text>
+<text x="1462.5" y="266" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#52637A">Next closing-price estimate</text>
+<rect x="1340" y="470" width="245" height="145" rx="18" fill="#DDF3EF" stroke="#238A7A" stroke-width="2"/>
+<text x="1462.5" y="500" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#172B4D">Contrastive projection</text>
+<text x="1462.5" y="526" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#52637A">Linear projection: 256 → 128</text>
+<text x="1462.5" y="546" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#52637A">ReLU · L2 normalization</text>
+<path d="M1280,380 L1340,265" fill="none" stroke="#C58722" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1280,405 L1340,535" fill="none" stroke="#238A7A" stroke-width="3" marker-end="url(#arrowTeal)"/>
+<rect x="1620" y="430" width="235" height="205" rx="18" fill="#FFFFFF" stroke="#238A7A" stroke-width="2"/>
+<text x="1737.5" y="460" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#172B4D">Temporal NT-Xent</text>
+<text x="1737.5" y="486" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">Neighboring batch positions:</text>
+<text x="1737.5" y="505" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">symmetric positive pairs</text>
+<text x="1737.5" y="524" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">Other in-batch pairs: negatives</text>
+<text x="1737.5" y="543" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#52637A">Temperature-scaled similarity</text>
+<path d="M1585,542 L1620,542" fill="none" stroke="#238A7A" stroke-width="3" marker-end="url(#arrowTeal)"/>
+<rect x="730" y="675" width="1125" height="105" rx="18" fill="#FFFFFF" stroke="#D8E0EA" stroke-width="1.6"/>
+<text x="758" y="707" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" fill="#7657AE">TRAINING OBJECTIVE</text>
+<text x="758" y="738" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700" fill="#172B4D">L = α · LNT-Xent + β · LMSE</text>
+<text x="1110" y="707" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" fill="#52637A">Cosine-scheduled weights</text>
+<text x="1110" y="733" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="500" fill="#52637A">α: 0.9 → 0.1  ·  β: 0.1 → 0.9</text>
+<text x="1110" y="757" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="500" fill="#52637A">Validation uses MSE only; contrastive branch is training-only.</text>
+<text x="52" y="820" font-family="Inter,Arial,sans-serif" font-size="12" fill="#718096">Conceptual architecture reconstructed from Second Approach.ipynb. Cross-modal attention operates on one vector per modality in this implementation.</text>
+</svg>

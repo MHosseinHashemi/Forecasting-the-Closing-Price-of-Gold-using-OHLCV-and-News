@@ -58,21 +58,6 @@ $$
 
 The weights follow a cosine schedule during the first half of training: the contrastive weight decreases from 0.9 to 0.1, while the regression weight increases from 0.1 to 0.9. Validation and inference use the regression head only. Since positive pairs are defined by neighboring batch positions, chronological ordering must be preserved when forming batches.
 
-## Repository Structure
-
-```text
-.
-├── First Approach.ipynb
-├── Second Approach.ipynb
-├── assets/
-│   ├── variant_1_framework.png
-│   ├── variant_2_framework.png
-│   ├── variant_1_framework.svg
-│   └── variant_2_framework.svg
-├── LICENSE
-└── README.md
-```
-
 ## Setup and Usage
 
 Install the main dependencies:
